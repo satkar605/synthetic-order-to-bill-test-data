@@ -1,0 +1,64 @@
+# Synthetic Enterprise Order-to-Bill Test Data Factory Configuration
+
+# Generation Parameters
+generation:
+  num_customers: 500
+  num_orders: 2000
+  months_of_invoices: 3
+  start_date: "2024-01-01"
+  end_date: "2024-03-31"
+  
+# Platform Configuration
+platforms:
+  premier:
+    enabled: true
+    plan_prefix: "PREMIER"
+  ssp:
+    enabled: true
+    plan_prefix: "SSP"
+  globys:
+    enabled: false
+    plan_prefix: "GLOBYS"
+
+# Edge Case Injection Rates (percentages)
+edge_cases:
+  missing_tax_id:
+    rate: 0.015  # 1.5%
+    channels: ["affiliate", "internal"]  # Only for these channels
+  
+  duplicate_tax_id:
+    rate: 0.005  # 0.5%
+  
+  contract_after_order:
+    rate: 0.01  # 1%
+  
+  provisioning_stuck:
+    rate: 0.03  # 3%
+    sla_hours: 48
+  
+  invoice_calculation_error:
+    rate: 0.002  # 0.2%
+  
+  payment_retry_pattern:
+    rate: 0.05  # 5% of payments fail twice then succeed
+  
+  ticket_before_order:
+    rate: 0.02  # 2% of tickets created before order
+  
+  churn_resurrect:
+    rate: 0.03  # 3% of customers churn then resurrect
+    churn_days: 60
+
+# Data Quality Rules
+data_quality:
+  require_tax_id: true
+  require_contract_for_order: true
+  require_order_for_provisioning: true
+  invoice_reconciliation_tolerance: 0.01  # $0.01 tolerance
+
+# Output Configuration
+output:
+  format: "parquet"  # parquet or csv
+  output_dir: "outputs"
+  compress: true
+

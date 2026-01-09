@@ -1,0 +1,18 @@
+[
+  {"sku": "BASE_PLAN", "name": "Base Plan Subscription", "base_price": 0.0},
+  {"sku": "ADDON_STORAGE_100GB", "name": "Storage Add-on 100GB", "base_price": 29.99},
+  {"sku": "ADDON_STORAGE_500GB", "name": "Storage Add-on 500GB", "base_price": 99.99},
+  {"sku": "ADDON_STORAGE_1TB", "name": "Storage Add-on 1TB", "base_price": 179.99},
+  {"sku": "ADDON_API_CALLS_10K", "name": "API Calls 10K/month", "base_price": 49.99},
+  {"sku": "ADDON_API_CALLS_50K", "name": "API Calls 50K/month", "base_price": 199.99},
+  {"sku": "ADDON_SUPPORT_PRIORITY", "name": "Priority Support", "base_price": 99.99},
+  {"sku": "ADDON_ANALYTICS_PRO", "name": "Advanced Analytics", "base_price": 149.99},
+  {"sku": "ADDON_SECURITY_ADV", "name": "Advanced Security", "base_price": 199.99},
+  {"sku": "ADDON_BACKUP_WEEKLY", "name": "Weekly Backup", "base_price": 39.99},
+  {"sku": "ADDON_BACKUP_DAILY", "name": "Daily Backup", "base_price": 79.99},
+  {"sku": "ADDON_INTEGRATION_SF", "name": "Salesforce Integration", "base_price": 129.99},
+  {"sku": "ADDON_INTEGRATION_HUB", "name": "HubSpot Integration", "base_price": 129.99},
+  {"sku": "ADDON_WHITE_LABEL", "name": "White Label Option", "base_price": 299.99},
+  {"sku": "ADDON_TRAINING_10H", "name": "Training 10 Hours", "base_price": 1999.99}
+]
+

@@ -1,0 +1,9 @@
+[
+  {"plan_id": "PREMIER_PRO", "plan_name": "Premier Professional", "monthly_mrc": 299.00, "setup_fee": 500.00, "is_premier": true, "is_ssp": false},
+  {"plan_id": "PREMIER_ENT", "plan_name": "Premier Enterprise", "monthly_mrc": 799.00, "setup_fee": 1500.00, "is_premier": true, "is_ssp": false},
+  {"plan_id": "PREMIER_ULTRA", "plan_name": "Premier Ultra", "monthly_mrc": 1499.00, "setup_fee": 3000.00, "is_premier": true, "is_ssp": false},
+  {"plan_id": "SSP_STANDARD", "plan_name": "SSP Standard", "monthly_mrc": 199.00, "setup_fee": 300.00, "is_premier": false, "is_ssp": true},
+  {"plan_id": "SSP_PLUS", "plan_name": "SSP Plus", "monthly_mrc": 399.00, "setup_fee": 600.00, "is_premier": false, "is_ssp": true},
+  {"plan_id": "SSP_ENTERPRISE", "plan_name": "SSP Enterprise", "monthly_mrc": 999.00, "setup_fee": 2000.00, "is_premier": false, "is_ssp": true}
+]
+
